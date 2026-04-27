@@ -87,7 +87,7 @@ namespace BooksRegister.Controllers
             livroEncontrado.stock = book.stock;
             livroEncontrado.UpdateAt = DateTime.UtcNow;
             
-            return Ok(book);
+            return NoContent();
         }
         
         [HttpDelete("{id}")]

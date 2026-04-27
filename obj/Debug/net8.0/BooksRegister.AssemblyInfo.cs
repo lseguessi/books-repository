@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BooksRegister")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b067fc58eb000bad9fabfa42c07e033d00c60e55")]
 [assembly: System.Reflection.AssemblyProductAttribute("BooksRegister")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BooksRegister")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
